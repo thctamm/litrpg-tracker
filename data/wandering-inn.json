@@ -1,0 +1,109 @@
+{
+  "id": "wandering-inn",
+  "name": "The Wandering Inn",
+  "books": [
+    {
+      "id": "vol-1",
+      "title": "Volume 1",
+      "chapters": [
+        { "id": "ch-1", "title": "Chapter 1 - A Girl and an Inn", "order": 1 },
+        { "id": "ch-2", "title": "Chapter 2 - Running into Trouble", "order": 2 },
+        { "id": "ch-3", "title": "Chapter 3 - Courier", "order": 3 }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "erin-solstice",
+      "name": "Erin Solstice",
+      "aliases": ["Innkeeper"],
+      "summary": "An innkeeper from Earth trying to make a life in Liscor's outskirts.",
+      "updates": [
+        {
+          "bookId": "vol-1",
+          "chapterId": "ch-1",
+          "order": 1,
+          "classes": [{ "name": "[Innkeeper]", "level": 1 }],
+          "skills": [{ "name": "Basic Cooking", "description": "Can prepare simple meals." }],
+          "gear": [{ "name": "Run-down inn", "description": "Inherited structure outside Liscor." }],
+          "location": "Ruined inn near Liscor",
+          "notes": "Arrives in Innworld and claims an abandoned inn."
+        },
+        {
+          "bookId": "vol-1",
+          "chapterId": "ch-3",
+          "order": 3,
+          "classes": [
+            { "name": "[Innkeeper]", "level": 5, "note": "Levels after hosting guests" }
+          ],
+          "skills": [
+            { "name": "Basic Cooking", "description": "Improved confidence." },
+            { "name": "Repaired Windows", "description": "Keeps the inn warm and secure." }
+          ],
+          "gear": [{ "name": "Cleaned common room", "description": "Inn is now habitable." }],
+          "location": "The Wandering Inn",
+          "notes": "After hosting adventurers, gains levels and repairs the inn."
+        }
+      ]
+    },
+    {
+      "id": "ryoka-griffin",
+      "name": "Ryoka Griffin",
+      "aliases": ["Runner"],
+      "summary": "A blunt courier from Earth who relies on speed and caution.",
+      "updates": [
+        {
+          "bookId": "vol-1",
+          "chapterId": "ch-2",
+          "order": 2,
+          "classes": [],
+          "skills": [
+            {
+              "name": "Runner's Instinct",
+              "description": "Sharp awareness while delivering messages."
+            }
+          ],
+          "gear": [{ "name": "Messenger bag", "description": "Carries letters and parcels." }],
+          "location": "Roads near Liscor",
+          "notes": "Introduced as a runner traveling the region."
+        },
+        {
+          "bookId": "vol-1",
+          "chapterId": "ch-3",
+          "order": 3,
+          "classes": [{ "name": "[Runner]", "level": 10 }],
+          "skills": [
+            { "name": "Runner's Instinct", "description": "Sharp awareness while delivering messages." },
+            { "name": "Dash", "description": "Short burst of speed to evade danger." }
+          ],
+          "gear": [{ "name": "Messenger bag", "description": "Weather-worn but reliable." }],
+          "location": "On the road to Liscor",
+          "notes": "After surviving a dangerous delivery, earns a class."
+        }
+      ]
+    },
+    {
+      "id": "relc",
+      "name": "Relc Grasstongue",
+      "aliases": ["Relc", "Drake Soldier"],
+      "summary": "A spear-wielding Drake [Guardsman] stationed in Liscor.",
+      "updates": [
+        {
+          "bookId": "vol-1",
+          "chapterId": "ch-2",
+          "order": 2,
+          "classes": [{ "name": "[Guardsman]", "level": 15 }],
+          "skills": [
+            { "name": "Spear Arts", "description": "Skilled with polearms." },
+            { "name": "Threat Assessment", "description": "Quickly gauges potential enemies." }
+          ],
+          "gear": [{ "name": "Steel spear", "description": "Standard issue weapon." }],
+          "location": "Liscor",
+          "notes": "Meets Erin during patrols and becomes a regular."
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "skills": []
+}
